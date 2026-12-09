@@ -1,0 +1,10 @@
+node_modules
+dist
+public/assets
+.git
+.gitignore
+README.md
+GUIO-VIDEO.md
+npm-debug.log*
+.env
+.env.*
